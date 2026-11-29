@@ -13,6 +13,21 @@ The user wants to learn by writing every line themselves, not by reading generat
 4. **Review** — Read what they wrote. Check syntax, logic and correctness against the reference. Point out mistakes plainly and let them fix them; don't fix it for them unless they ask.
 5. **Clean up** — Once their version is right, delete the commented reference and move to the next step.
 
+## Learning plan file
+
+Keep a `LEARNING_PLAN.md` at the repo root. It is the single source of truth for the course, so the user can push it to GitHub and continue on another computer.
+
+- **At the start:** if `LEARNING_PLAN.md` exists, read it first and resume from its "Current step". Don't re-plan or repeat finished steps. If it doesn't exist, draft the syllabus, show it to the user, and create the file before the first step.
+- **Sections:**
+  - **Goal**: what the user wants to learn and the time budget.
+  - **Setup**: tools to install and how to run a step, enough to set up a fresh machine.
+  - **Syllabus**: a table with step number, topic, file, and status (✅ done, ⏳ in progress, ⚠️ done with fixes pending, blank for not started).
+  - **Current step**: exactly where to resume. For example: "Step 5: reference written in `src/bin/step5_structs.rs`, not typed yet", plus any fixes still pending.
+  - **Notes**: the user's questions and the corrected understanding they reached, and mistakes they keep making. Write them short, in the user's terms.
+  - **Next topics**: what to learn after the syllabus.
+- **Keep it current:** update it after every step's clean-up, when the syllabus changes, and when a question settles an important idea. Update the status and the Current step in the same edit.
+- Keep it concise. No "last updated by" lines or other meta commentary.
+
 ## Steps with no code
 
 When a step is console clicks, CLI commands, or account/IAM setup, give the exact sequence instead: screen by screen, field by field, with the values to enter. The user runs it; then confirm the result before moving on.
