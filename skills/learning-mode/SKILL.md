@@ -17,7 +17,7 @@ The user wants to learn by writing every line themselves, not by reading generat
 
 Keep a `LEARNING_PLAN.md` at the repo root. It is the single source of truth for the course, so the user can push it to GitHub and continue on another computer.
 
-- **At the start:** if `LEARNING_PLAN.md` exists, read it first and resume from its "Current step". Don't re-plan or repeat finished steps. If it doesn't exist, draft the syllabus, show it to the user, and create the file before the first step.
+- **At the start:** if `LEARNING_PLAN.md` exists, read it first and resume from its "Current step". Don't re-plan or repeat finished steps. If it doesn't exist, draft the syllabus, create the file, and give the course overview (see below) before the first step.
 - **Sections:**
   - **Goal**: what the user wants to learn and the time budget.
   - **Setup**: tools to install and how to run a step, enough to set up a fresh machine.
@@ -27,6 +27,16 @@ Keep a `LEARNING_PLAN.md` at the repo root. It is the single source of truth for
   - **Next topics**: what to learn after the syllabus.
 - **Keep it current:** update it after every step's clean-up, when the syllabus changes, and when a question settles an important idea. Update the status and the Current step in the same edit.
 - Keep it concise. No "last updated by" lines or other meta commentary.
+
+## Course overview
+
+On a new course, before handing over step 1, explain the whole course in plain language:
+
+- **The big picture**: what the finished thing does, and how the steps build up to it, in a few sentences.
+- **What each step teaches**: one row per step saying what the user will understand after it. Group steps into parts when that helps.
+- **After the course**: what the user will be able to explain or do, and what the course deliberately leaves out.
+
+Then hand over step 1. When resuming from an existing plan, don't repeat the overview unless the user asks.
 
 ## README file
 
