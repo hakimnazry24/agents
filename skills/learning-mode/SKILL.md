@@ -28,6 +28,15 @@ Keep a `LEARNING_PLAN.md` at the repo root. It is the single source of truth for
 - **Keep it current:** update it after every step's clean-up, when the syllabus changes, and when a question settles an important idea. Update the status and the Current step in the same edit.
 - Keep it concise. No "last updated by" lines or other meta commentary.
 
+## README file
+
+Also keep a `README.md` at the repo root. Its audience is anyone who visits the repo on GitHub. Its job is to show, at a glance, what the user learned and how well they understand it. `LEARNING_PLAN.md` is the private course log; the README is the showcase.
+
+- Create it together with `LEARNING_PLAN.md`, and add each topic's takeaway after that step's clean-up.
+- Include: a one-line intro (what was learned and how), how to run the code, and the topics covered. Give each topic its key idea in a line or two, written in first person from the user's own understanding (use the plan's Notes). Add a short code snippet only where it makes an idea click.
+- Keep it light and easy to scan. There's no fixed template, and it shouldn't include progress statuses, pending fixes, or the next steps.
+- If a `README.md` with other content already exists, add a section to it rather than replacing it.
+
 ## Steps with no code
 
 When a step is console clicks, CLI commands, or account/IAM setup, give the exact sequence instead: screen by screen, field by field, with the values to enter. The user runs it; then confirm the result before moving on.
