@@ -12,6 +12,9 @@
     }
   },
   "autoUpdatesChannel": "latest",
+  "permissions": {
+    "defaultMode": "auto"
+  },
   "theme": "dark",
   "modelSettings": {
     "claude-opus-5-5": {

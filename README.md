@@ -7,7 +7,7 @@ My personal Claude Code setup: global instructions, skills, and settings, so any
 | Path | Installs to | What it is |
 |---|---|---|
 | `CLAUDE.md` | `~/.claude/CLAUDE.md` | Global instructions for every project |
-| `settings.json` | `~/.claude/settings.json` | Model, theme, and plugins (e.g. `i-have-adhd`) |
+| `settings.json` | `~/.claude/settings.json` | Model, theme, plugins (e.g. `i-have-adhd`), and sessions starting in Auto mode |
 | `skills/<name>/` | `~/.claude/skills/<name>/` | Custom skills, e.g. `learning-mode` |
 | `hooks/<name>` | `~/.claude/hooks/<name>` | Hook scripts that `settings.json` runs, e.g. the `ui-preview` reminder (needs `jq`) |
 | `vscode/setup-prompt.md` | not installed; paste into Claude Code | Prompt that sets up VS Code layout and Claude-chat shortcuts, one for Mac and one for Windows |
