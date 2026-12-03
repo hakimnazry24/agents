@@ -28,6 +28,8 @@ The script asks how to install:
 - **Replace**: the repo's `CLAUDE.md`, `settings.json`, skills and hooks overwrite yours. Skills and hooks you have that aren't in the repo are kept.
 - **Merge**: only adds what's missing. New settings, new `##` sections of `CLAUDE.md`, new skills and new hooks are added; where both have a value, yours wins. Needs `jq`.
 
+It also adds `**/.claude/worktrees/` to your global git ignore, so the separate working copies Claude makes for parallel chats never show up as changes in your repos.
+
 On Windows, run it from Git Bash. Existing files are backed up to `~/.claude/backups/` before anything changes. Restart Claude Code afterwards.
 
 ## Adding or updating something

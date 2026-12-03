@@ -105,4 +105,13 @@ for style in "$REPO_DIR"/output-styles/*.md; do
   cp "$style" "$target"
 done
 
+GIT_IGNORE="$(git config --global --path core.excludesFile || echo "$HOME/.config/git/ignore")"
+WORKTREE_PATTERN='**/.claude/worktrees/'
+mkdir -p "$(dirname "$GIT_IGNORE")"
+touch "$GIT_IGNORE"
+if ! grep -qxF "$WORKTREE_PATTERN" "$GIT_IGNORE"; then
+  printf '%s\n' "$WORKTREE_PATTERN" >> "$GIT_IGNORE"
+  echo "Added $WORKTREE_PATTERN to your global git ignore ($GIT_IGNORE)"
+fi
+
 echo "Installed into $CLAUDE_DIR using $MODE mode (previous files backed up to $BACKUP_DIR)"
