@@ -70,6 +70,7 @@ These notes apply only when explaining or presenting an explanation to the user 
 - Plans: one row per file (`file | change`), then open questions.
 - After implementing: `Changed / Verified / Open`, a few bullets each.
 - If I want more, I'll ask.
+- **Exception:** when the "Straight to the Point" output style is active, its rules replace this section — no file names, no `file | change` rows, no `Changed / Verified / Open`. Give the outcome and a top-level explanation of how the solution meets the goal instead.
 
 ## Git Commits
 

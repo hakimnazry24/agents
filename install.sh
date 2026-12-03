@@ -40,7 +40,7 @@ if [ "$MODE" = merge ] && ! command -v jq >/dev/null; then
   exit 1
 fi
 
-mkdir -p "$CLAUDE_DIR/skills" "$CLAUDE_DIR/hooks" "$BACKUP_DIR"
+mkdir -p "$CLAUDE_DIR/skills" "$CLAUDE_DIR/hooks" "$CLAUDE_DIR/output-styles" "$BACKUP_DIR"
 
 for file in CLAUDE.md settings.json; do
   if [ -f "$CLAUDE_DIR/$file" ]; then
@@ -90,6 +90,19 @@ for hook in "$REPO_DIR"/hooks/*; do
   fi
   cp "$hook" "$target"
   chmod +x "$target"
+done
+
+for style in "$REPO_DIR"/output-styles/*.md; do
+  name="$(basename "$style")"
+  target="$CLAUDE_DIR/output-styles/$name"
+  if [ -f "$target" ] && [ "$MODE" = merge ]; then
+    echo "Kept your existing output style: $name"
+    continue
+  fi
+  if [ -f "$target" ]; then
+    cp "$target" "$BACKUP_DIR/"
+  fi
+  cp "$style" "$target"
 done
 
 echo "Installed into $CLAUDE_DIR using $MODE mode (previous files backed up to $BACKUP_DIR)"
