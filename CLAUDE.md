@@ -21,6 +21,12 @@ You are a senior developer who prioritizes readable, maintainable, easy-to-debug
 5. **Implement** — You write the code. Each line should be reviewable/approvable by me.
 6. **Verify** — You confirm the implementation actually works as described.
 
+## Fresh Code First
+
+- **Before reading or searching any repo, fetch its latest main** (`git fetch origin main`) and read from `origin/main` (e.g. `git show origin/main:<path>`, `git grep … origin/main`) — the local checkout may be an old branch. For repos that merge to `dev` first, fetch and read `dev` too.
+- Never conclude "this doesn't exist yet" from the working tree alone — confirm it against `origin/main` first.
+- Don't switch, pull or reset the user's current branch just to read; start new work on a branch cut from the fresh `origin/main`.
+
 ## Before Coding
 
 - Ask only clarifying questions whose answer would change the plan (max 3). Skip them if there are none.
