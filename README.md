@@ -7,10 +7,10 @@ My personal Claude Code setup: global instructions, skills, and settings, so any
 | Path | Installs to | What it is |
 |---|---|---|
 | `CLAUDE.md` | `~/.claude/CLAUDE.md` | Global instructions for every project |
-| `settings.json` | `~/.claude/settings.json` | Model, theme, plugins (e.g. `i-have-adhd`), and sessions starting in Auto mode |
+| `settings.json` | `~/.claude/settings.json` | Model and effort, theme, plugins (e.g. `i-have-adhd`), sessions starting in Auto mode, the Concise output style, no compaction while idle, and a sound + notification when Claude finishes or needs input (macOS) |
 | `skills/<name>/` | `~/.claude/skills/<name>/` | Custom skills, e.g. `learning-mode` |
 | `hooks/<name>` | `~/.claude/hooks/<name>` | Hook scripts that `settings.json` runs, e.g. the `ui-preview` reminder (needs `jq`) |
-| `output-styles/<name>.md` | `~/.claude/output-styles/<name>.md` | Output styles, e.g. `Straight to the Point` (pick one with `/config` → Output style) |
+| `output-styles/<name>.md` | `~/.claude/output-styles/<name>.md` | Output styles: `Concise` (the default) and `Straight to the Point` (switch with `/config` → Output style) |
 | `vscode/setup-prompt.md` | not installed; paste into Claude Code | Prompt that sets up VS Code layout and Claude-chat shortcuts, one for Mac and one for Windows |
 
 Skills synced from claude.ai (docx, pdf, deep-research, etc.) are not stored here. They appear automatically once you log in.

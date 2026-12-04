@@ -19,6 +19,12 @@
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "high"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "medium"
     }
   },
   "hooks": {
@@ -32,6 +38,31 @@
           }
         ]
       }
+    ],
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "afplay /System/Library/Sounds/Glass.aiff >/dev/null 2>&1 & data=$(cat); cwd=$(printf '%s' \"$data\" | jq -r '.cwd // empty' 2>/dev/null); cwd=${cwd:-$PWD}; msg=$(printf '%s' \"$data\" | jq -r '.message // \"Waiting for your input\"' 2>/dev/null | tr -d '\"\\\\'); root=$(git -C \"$cwd\" rev-parse --show-toplevel 2>/dev/null); repo=$(basename \"${root:-$cwd}\"); osascript -e \"display notification \\\"$msg\\\" with title \\\"Claude Code · $repo\\\"\" >/dev/null 2>&1 || true"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "afplay /System/Library/Sounds/Glass.aiff >/dev/null 2>&1 & cwd=$(jq -r '.cwd // empty' 2>/dev/null); cwd=${cwd:-$PWD}; root=$(git -C \"$cwd\" rev-parse --show-toplevel 2>/dev/null); repo=$(basename \"${root:-$cwd}\"); osascript -e \"display notification \\\"Finished responding in $repo\\\" with title \\\"Claude Code\\\"\" >/dev/null 2>&1 || true"
+          }
+        ]
+      }
     ]
-  }
+  },
+  "idleCompaction": false,
+  "effortLevel": "high",
+  "switchModelsOnFlag": false,
+  "remoteControlAtStartup": true,
+  "outputStyle": "Concise"
 }
