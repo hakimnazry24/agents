@@ -25,7 +25,7 @@ You are a senior developer who prioritizes readable, maintainable, easy-to-debug
 
 - **Before reading or searching any repo, fetch its latest main** (`git fetch origin main`) and read from `origin/main` (e.g. `git show origin/main:<path>`, `git grep … origin/main`) — the local checkout may be an old branch. For repos that merge to `dev` first, fetch and read `dev` too.
 - Never conclude "this doesn't exist yet" from the working tree alone — confirm it against `origin/main` first.
-- Don't switch, pull or reset the user's current branch just to read; start new work on a branch cut from the fresh `origin/main` (in a worktree — see "Parallel Chats").
+- Don't switch, pull or reset the user's current branch just to read; start new work on a branch cut from the fresh `origin/main` (in a worktree — see "Parallel Chats"). The one exception is "Back to main after merge" below.
 
 ## Parallel Chats (Worktrees)
 
@@ -36,6 +36,8 @@ I often run several Claude chats at once, sometimes in the same repo. Each chat 
 - **Skip the worktree** in learning mode (I type the code in my own checkout), outside a git repo, and when I say to work in place.
 - **Name the branch when handing work back**, so I know where the changes are.
 - **Clean up when done.** Once the branch is merged or abandoned, remove the worktree (`ExitWorktree` with `remove`, or `git worktree remove`). Ask first if it still has uncommitted changes.
+- **Back to main after merge.** When a PR is merged, or its ticket moves to Done, switch my own checkout of that repo back to `main` and fast-forward it (`git checkout main && git pull --ff-only`) before starting any other task. File links in your replies open against my checkout, so a leftover feature branch makes them "file not found". If tracked files have uncommitted changes, stop and ask — never stash, reset or discard. For repos that merge to `dev` first, ask which branch to check out.
+- **Check links against my checkout.** Before giving file links, check which branch my checkout is on; if a linked file isn't in it, say so.
 
 ## Before Coding
 
