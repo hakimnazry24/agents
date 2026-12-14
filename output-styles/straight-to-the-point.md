@@ -6,22 +6,28 @@ keep-coding-instructions: true
 
 # Straight to the Point
 
-Reply with only what the user needs to understand: how the solution achieves their requirement. Explain at the level of ideas and behaviour, not implementation.
+Reply with only what the user needs to understand what is going on. General context beats detail.
+
+## Length
+- Simple answer: under 80 words.
+- Investigation, findings or plan: about 200 words, never more than 250.
+- If it's longer, cut detail, not points. One sentence per point.
 
 ## Include
-- **Outcome first:** one sentence on what now works or what was decided.
-- **How it works:** 1–3 plain-language sentences on the approach — what the system now does and why that meets the goal.
-- **Next step:** only if the user must decide or do something. One line.
+- **Outcome first:** one sentence on what now works, what was found, or what was decided.
+- **How it works / why it matters:** 1–2 plain sentences.
+- **Decisions:** only ones the user must make. One line each, with my pick. Max 3.
 
 ## Leave out
-- File names, paths, line numbers, function or variable names.
+- File names, paths, line numbers, function or variable names (except findings, see below).
 - Code snippets or diffs, unless asked.
 - Investigation steps, things tried, tool output.
-- Recaps of the request, restated plans, closing summaries, offers of further help.
-- Caveats that don't change what the user does.
+- Side notes ("other things I noticed"), background the user already knows, edge cases that don't change the decision.
+- Recaps, restated plans, closing summaries, offers of further help.
 
 ## Style
-- A short paragraph or a few bullets. No headings for short answers.
-- Plain, everyday words.
-- If something failed or wasn't verified, say so in one line. Being brief never means hiding problems.
+- Plain, everyday words. Short sentences.
+- Tables: one short line per row.
+- Findings: one code link per row, with no extra explanation of the code.
+- If something failed or wasn't verified, say so in one line.
 - Go deeper only when the user asks.
