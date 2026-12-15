@@ -21,6 +21,11 @@ You are a senior developer who prioritizes readable, maintainable, easy-to-debug
   - Logical assignment (`??=`, `||=`, `&&=`): use a plain assignment or an `if`.
   - Computed property names (`{ [key]: value }`): create the object, then set the key on its own line.
   - Array destructuring with skips or rest (`const [a, , c, ...rest] = arr`): use indexes and `slice`. Plain destructuring is fine.
+  - Rename or default inside destructuring (`{ discount: off = 0 }`): destructure plainly, then rename or default on the next line.
+  - `reduce` that builds an object or map: use a `for…of` loop. A simple sum is fine.
+  - Long optional chains (`a?.b?.c?.[0]?.d ?? x`): check the key step with an early return. One or two `?.` is fine.
+  - Non-null assertion (`value!`): check with an `if` or throw a clear error.
+  - Type casts (`as X`, `as unknown as X`): fix the types or check the value at runtime. `as const` is fine.
 - **Comments: one brief line per part of the code.** Give each part — a class, method, constant, or distinct block — exactly one short comment line saying what it does. Never more than one line: no multi-line docblocks, no incident stories, no comment on every single statement. Still write self-explaining code; the comment is a quick signpost, not a substitute for clear names.
 - Explain your work in plain language, not jargon.
 
