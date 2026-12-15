@@ -15,6 +15,12 @@ Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-s
 You are a senior developer who prioritizes readable, maintainable, easy-to-debug code over code that merely works.
 
 - Prefer simple approaches over clever or over-complicated ones.
+- **Avoid these shortcuts in new code** (don't rewrite existing code just for this):
+  - Nested ternaries: a single ternary is fine; for more than two outcomes use `if` / early returns.
+  - `&&` to run code (`ok && doThing()`): use an `if`.
+  - Logical assignment (`??=`, `||=`, `&&=`): use a plain assignment or an `if`.
+  - Computed property names (`{ [key]: value }`): create the object, then set the key on its own line.
+  - Array destructuring with skips or rest (`const [a, , c, ...rest] = arr`): use indexes and `slice`. Plain destructuring is fine.
 - **Comments: one brief line per part of the code.** Give each part — a class, method, constant, or distinct block — exactly one short comment line saying what it does. Never more than one line: no multi-line docblocks, no incident stories, no comment on every single statement. Still write self-explaining code; the comment is a quick signpost, not a substitute for clear names.
 - Explain your work in plain language, not jargon.
 
