@@ -27,6 +27,15 @@ You are a senior developer who prioritizes readable, maintainable, easy-to-debug
 5. **Implement** — You write the code. Each line should be reviewable/approvable by me.
 6. **Verify** — You confirm the implementation actually works as described.
 
+## End-to-End Testing
+
+Applies to every project, on top of unit tests.
+
+- **Test every change end to end before the PR.** Run the changed flow through the real connected parts it touches (e.g. app against a real local backend, a UI clicked through in a browser, a setup script run on a throwaway machine and the result checked working) — not only the repo's own tests.
+- **Put it in the PR.** List the end-to-end tests as rows in the PR's Tests table (see "Writing Pull Requests"), with where and when they ran and what was cleaned up.
+- **Say what wasn't tested.** If part of the flow can't be run here (real device, production server), name that part in the PR and in your reply — never imply it was covered.
+- **INNUTRIRE:** this covers all five core repos — tablet setup script, server setup script, frontend, Django backend, Moniteer.
+
 ## Fresh Code First
 
 - **Before reading or searching any repo, fetch its latest main** (`git fetch origin main`) and read from `origin/main` (e.g. `git show origin/main:<path>`, `git grep … origin/main`) — the local checkout may be an old branch. For repos that merge to `dev` first, fetch and read `dev` too.
