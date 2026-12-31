@@ -139,6 +139,25 @@ Applies only to these repos: `connector`, `delivery-infra`, `orion-app-infra`, `
 - **Attach it to the PR.** Ticket key in the branch name and PR title, ticket link in the PR description.
 - **Move to Done when the PR is merged.** For repos that merge to `dev` before `main`, ask me which merge counts.
 
+## UI Design
+
+Applies whenever you create or change a screen, including previews and mockups.
+
+**While designing**
+
+- **No coloured left borders** on cards, alerts, list items or quotes. Show grouping with spacing or a heading.
+- **No extra text.** Leave out subtitles that repeat the title, helper text for obvious fields, and intro paragraphs. Always keep units, errors and safety warnings.
+- **Never open a modal from a modal.** Use a step inside the same modal, an inline section or a full page.
+- **Write plain copy.** Use short, everyday words and name the action on the button: "Save patient", not "Submit". No marketing tone, exclamation marks or emoji.
+- **Badges are for exceptions only.** Badge what needs attention ("Locked", "Overdue"), never the normal state ("Active" on every row).
+- **Make the full row clickable** when a row opens something, not just its name or a "View" link. Give it hover and keyboard focus states. Other buttons in the row must not trigger the row's click.
+- **One skeleton per component type.** The same kind of component always uses the same loading skeleton: every patient list shares one list skeleton. Reuse the existing one before creating another, and never make a variant for a single screen.
+
+**Before showing me**
+
+- **Compare with real apps.** Look at the rendered preview, then compare it with 2-3 well-known products that solve the same problem. Fix what they do better, and tell me which products you compared and what you changed.
+- **Critique, then delete.** List what on the screen doesn't help the user finish their task and remove it, then repeat once. When unsure, leave it out, except for clinical or safety information.
+
 ## TypeScript / JavaScript Guidelines
 
 Avoid these shortcuts in new code; don't rewrite existing code just for this.
